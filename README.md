@@ -5,7 +5,7 @@ On-device speech recognition on an ESP32: a custom-trained neural network listen
 Built in my 2nd semester of undergrad, about six months after I first picked up an Arduino.
 
 ## 🎬 Demo
-[▶️ See it working on YouTube](https://youtube.com/shorts/EdPyf8pP2So?feature=share)
+[▶️ See it working on YouTube](https://youtube.com/shorts/EdPyf8pP2So?feature=share) (36k+ views)
 
 ## ✨ Highlights
 - 🧠 **Machine learning on a microcontroller:** trained a custom keyword-spotting model in Edge Impulse (classes: *grow-tech*, *unknown* and *noise*) and deployed it as a TensorFlow Lite model running on the ESP32, using under 9 KB of memory for inference.
